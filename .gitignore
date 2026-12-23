@@ -10,3 +10,6 @@ resources/
 
 # OS
 .DS_Store
+
+# make upgrade backups
+*.json.bak
