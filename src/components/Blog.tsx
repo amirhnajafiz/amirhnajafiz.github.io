@@ -6,7 +6,7 @@ import { Section, SectionHeading } from "./Section";
 export function Blog() {
   return (
     <Section id="blog">
-      <SectionHeading icon={<PencilIcon />}>Blog</SectionHeading>
+      <SectionHeading icon={<PencilIcon />} path="~/blog">Blog</SectionHeading>
       <div className="blog-grid">
         {blog.map((post, i) => (
           <motion.a

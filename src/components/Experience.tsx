@@ -6,7 +6,7 @@ import { Section, SectionHeading } from "./Section";
 export function Experience() {
   return (
     <Section id="experience">
-      <SectionHeading icon={<BriefcaseIcon />}>Work Experience</SectionHeading>
+      <SectionHeading icon={<BriefcaseIcon />} path="~/experience">Work Experience</SectionHeading>
       <div className="timeline">
         {experience.map((e, i) => (
           <motion.article

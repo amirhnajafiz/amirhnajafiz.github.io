@@ -4,7 +4,7 @@
     "company": "File Systems and Storage Lab (FSL), Stony Brook University",
     "period": "2024 - Present",
     "type": "Full-time",
-    "description": "Designing distributed, secure, and reliable clusters for running machine learning applications. Setting up runtime platforms such as OpenShift and Kubernetes on top of CephFS, NFS, and other distributed file systems."
+    "description": "Designing distributed, secure, and reliable clusters for running AI workloads. Setting up runtime platforms such as OpenShift and Kubernetes on top of CephFS, NFS, and other distributed file systems."
   },
   {
     "role": "R&D Engineer",

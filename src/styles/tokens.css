@@ -1,38 +1,54 @@
-/* Design tokens — the single source of truth for the warm blue/purple/orange
-   theme. Change a value here and it propagates across the whole site. */
+/* Design tokens: the single source of truth for the site's one calm theme.
+   Three research pillars each own an accent hue:
+     teal   → Operating Systems
+     indigo → Storage for AI
+     amber  → AI Agent Security
+   Text-colour variants (--os, --storage, --security) meet WCAG AA (≥4.5:1) on
+   both --surface and --bg-alt. "-bright" variants are for fills and
+   decoration only, never for body text. */
 :root {
-  /* Brand — warm blue → purple → orange */
-  --blue: #4f6ef7;
-  --blue-deep: #3a4fd6;
-  --purple: #8b5cf6;
-  --purple-deep: #6d3ff0;
-  --orange: #ff8c42;
-  --orange-deep: #f5731f;
+  /* Pillar accents */
+  --os: #0f766e;
+  --os-bright: #2bb3a3;
+  --os-soft: rgba(43, 179, 163, 0.12);
 
-  /* Surfaces & ink (warm neutrals) */
-  --bg: #faf7f3;
-  --bg-tint: #f3eee7;
+  --storage: #4f46e5;
+  --storage-bright: #8b91f0;
+  --storage-soft: rgba(99, 102, 241, 0.11);
+
+  --security: #a04806;
+  --security-bright: #eaa23a;
+  --security-soft: rgba(234, 162, 58, 0.14);
+
+  /* Primary UI accent = the OS teal */
+  --accent: var(--os);
+  --accent-bright: var(--os-bright);
+  --accent-soft: var(--os-soft);
+
+  /* Surfaces & ink: cool, low-glare neutrals */
+  --bg: #f6f8fb;
+  --bg-alt: #edf2f7;
   --surface: #ffffff;
-  --ink: #1f1a2e;
-  --muted: #6b6577;
-  --border: #ece6df;
+  --ink: #172233;
+  --muted: #4f5d70;
+  --border: #dde4ec;
+  --grid-line: rgba(23, 34, 51, 0.05);
 
   /* Composed */
-  --gradient-brand: linear-gradient(120deg, var(--blue), var(--purple) 55%, var(--orange));
-  --gradient-brand-soft: linear-gradient(
-    120deg,
-    rgba(79, 110, 247, 0.12),
-    rgba(139, 92, 246, 0.12) 55%,
-    rgba(255, 140, 66, 0.12)
+  --gradient-pillars: linear-gradient(
+    90deg,
+    var(--os-bright),
+    var(--storage-bright) 50%,
+    var(--security-bright)
   );
 
-  /* Shadows — soft, slightly purple-tinted */
-  --shadow-sm: 0 1px 2px rgba(31, 26, 46, 0.06);
-  --shadow-md: 0 10px 30px -12px rgba(109, 63, 240, 0.25);
-  --shadow-lg: 0 24px 60px -20px rgba(109, 63, 240, 0.35);
+  /* Shadows: soft, slate-tinted */
+  --shadow-sm: 0 1px 2px rgba(23, 34, 51, 0.05);
+  --shadow-md: 0 12px 28px -14px rgba(23, 34, 51, 0.22);
+  --shadow-lg: 0 24px 56px -22px rgba(23, 34, 51, 0.3);
 
   /* Layout */
-  --max-width: 1080px;
+  --max-width: 1100px;
   --radius: 16px;
   --radius-sm: 10px;
   --nav-height: 64px;
@@ -40,4 +56,6 @@
   /* Typography */
   --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, Helvetica,
     Arial, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas,
+    monospace;
 }

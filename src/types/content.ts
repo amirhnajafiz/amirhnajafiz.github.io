@@ -11,16 +11,36 @@ export interface ProfileDetail {
   icon: DetailIcon;
 }
 
-export interface Profile {
+/** A quotation with its citation, shown beside the bio. */
+export interface Quote {
+  text: string;
+  author: string;
+  /** Where the quote comes from, e.g. "Plato, Apology 38a". */
+  source: string;
+  /** Optional link to the cited source. */
+  url?: string;
+}
+
+/** A footnote referenced from the bio with a `[^id]` marker. */
+export interface Citation {
+  id: string;
+  source: string;
+  /** Optional short explanation or excerpt. */
+  note?: string;
+  url?: string;
+}
+
+/** Personal information and bio, from about.json. */
+export interface About {
   name: string;
   shortName: string;
   photo: string;
   tagline: string;
   details: ProfileDetail[];
   email: string;
-}
-
-export interface About {
+  quote?: Quote;
+  /** Footnotes; cite one in a paragraph by writing `[^id]` where it applies. */
+  citations?: Citation[];
   paragraphs: string[];
 }
 
@@ -98,7 +118,6 @@ export interface NavItem {
 export interface Site {
   siteTitle: string;
   logo: string;
-  background: string;
   copyright: string;
   nav: NavItem[];
 }
@@ -106,4 +125,19 @@ export interface Site {
 /** CV download — `link` points to the résumé file. */
 export interface Cv {
   link: string;
+}
+
+/** The three research areas that define the site's theme. */
+export type PillarId = "os" | "storage" | "security";
+
+export interface ResearchPillar {
+  id: PillarId;
+  title: string;
+  summary: string;
+  keywords: string[];
+}
+
+export interface Research {
+  intro: string;
+  pillars: ResearchPillar[];
 }

@@ -8,7 +8,7 @@ import type {
   ExperienceEntry,
   LinkItem,
   Paper,
-  Profile,
+  Research,
   Site,
   SkillGroup,
   SocialLink,
@@ -21,15 +21,15 @@ import cvData from "./cv.json";
 import educationData from "./education.json";
 import experienceData from "./experience.json";
 import papersData from "./papers.json";
-import profileData from "./profile.json";
 import projectsData from "./projects.json";
+import researchData from "./research.json";
 import siteData from "./site.json";
 import skillsData from "./skills.json";
 import socialData from "./social.json";
 import studentsData from "./students.json";
 
-export const profile = profileData as Profile;
 export const about = aboutData as About;
+export const research = researchData as Research;
 export const education = educationData as EducationEntry[];
 export const experience = experienceData as ExperienceEntry[];
 export const skills = skillsData as SkillGroup[];

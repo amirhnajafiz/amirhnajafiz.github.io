@@ -141,6 +141,36 @@ export const SparklesIcon = (p: IconProps) => (
   </svg>
 );
 
+export const CpuIcon = (p: IconProps) => (
+  <svg {...stroke(p)}>
+    <rect width="14" height="14" x="5" y="5" rx="2" />
+    <rect width="6" height="6" x="9" y="9" rx="1" />
+    <path d="M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3" />
+  </svg>
+);
+
+export const DatabaseIcon = (p: IconProps) => (
+  <svg {...stroke(p)}>
+    <ellipse cx="12" cy="5" rx="8" ry="3" />
+    <path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5" />
+    <path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3" />
+  </svg>
+);
+
+export const ShieldIcon = (p: IconProps) => (
+  <svg {...stroke(p)}>
+    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z" />
+    <path d="m9 12 2 2 4-4" />
+  </svg>
+);
+
+export const CompassIcon = (p: IconProps) => (
+  <svg {...stroke(p)}>
+    <circle cx="12" cy="12" r="10" />
+    <path d="m16.2 7.8-2.1 6.3-6.3 2.1 2.1-6.3 6.3-2.1Z" />
+  </svg>
+);
+
 /* ----- Brand icons (filled) ----- */
 const GitHubIcon = (p: IconProps) => (
   <svg viewBox="0 0 24 24" fill="currentColor" {...p}>

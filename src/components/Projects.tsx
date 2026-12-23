@@ -5,8 +5,8 @@ import { Section, SectionHeading } from "./Section";
 
 export function Projects() {
   return (
-    <Section id="projects" className="section-tinted">
-      <SectionHeading icon={<StackIcon />}>Projects ({projects.length})</SectionHeading>
+    <Section id="projects">
+      <SectionHeading icon={<StackIcon />} path="~/projects">Projects ({projects.length})</SectionHeading>
       <LinkList items={projects} />
     </Section>
   );

@@ -1,7 +1,38 @@
 {
+  "name": "Amir Hossein Najafi Zadeh",
+  "shortName": "Amir Zadeh",
+  "photo": "/images/self.jpeg",
+  "tagline": "Operating Systems - Storage for AI - Autonomous Agents Security",
+  "details": [
+    { "label": "Role", "value": "Research Assistant @ File System and Storage Lab", "icon": "role" },
+    { "label": "Location", "value": "Stony Brook, New York, USA", "icon": "location" },
+    { "label": "Office", "value": "New Computer Science Building, Room 306", "icon": "office" }
+  ],
+  "email": "anajafizadeh@cs.stonybrook.edu",
+  "quote": {
+    "text": "The unexamined life is not worth living.",
+    "author": "Socrates",
+    "source": "Plato, Apology 38a",
+    "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0170:text=Apol.:section=38a"
+  },
+  "citations": [
+    {
+      "id": "phaedrus",
+      "source": "Plato, Phaedrus 275a",
+      "note": "Writing will give learners \"the appearance of wisdom, not true wisdom.\"",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0174:text=Phaedrus:section=275a"
+    },
+    {
+      "id": "apology",
+      "source": "Plato, Apology 38c",
+      "note": "After his death sentence, Socrates warns Athens it will be blamed \"for having killed Socrates, a wise man.\"",
+      "url": "https://www.perseus.tufts.edu/hopper/text?doc=Perseus:text:1999.01.0170:text=Apol.:section=38c"
+    }
+  ],
   "paragraphs": [
-    "I am a Computer Science PhD candidate at Stony Brook University. I am a member of the File Systems and Storage Lab (FSL) and I am advised by Prof. Erez Zadok. My research interests are in distributed systems, cloud computing, and storage systems. I am currently working on designing distributed, secure and reliable clusters for running machine learning applications. This involves setting up runtime applications like OpenShift and Kubernetes on top of CephFS, NFS, and other distributed file systems.",
-    "Before starting my PhD, I worked as a full-time Cloud Engineer at Snapp for three years. During this time, I gained valuable experience in cloud and software engineering. I developed VoIP and CEMQ services and managed OpenShift clusters. My responsibilities included cluster orchestration, operator management, monitoring, and application delivery services. At that time, I was also completing my undergraduate studies at the Amirkabir University of Technology in Tehran.",
-    "I have always been fascinated by computer systems. My journey began in my first year of undergraduate studies when I started developing websites using WordPress. This initial interest in web development soon expanded to software and infrastructure. During my bachelor's degree, I realized that university alone wasn't enough to satisfy my curiosity, so I decided to gain practical experience by joining the industry. After some time, I sought new challenges and applied to Stony Brook University, where I was accepted. I am passionate about cloud computing, computer networks, programming languages, and storage systems. My favorite programming language is Golang, and I enjoy using Notion for organizing my work. I am constantly engaged in building new things or learning about the latest advancements in technology."
+    "A computer is the only tool I know that turns thought into action. You imagine something, you type it, and it happens, sometimes permanently. It never asks whether you should.",
+    "I think the brilliance of researchers and the talent of engineers will end in humanity's doom. I should know, I'm both. I spent five years as a Computer Engineer, teaching machines to obey. Now I'm a Computer Science PhD student, learning to doubt them. I work on the systems beneath your AI assistants, the part nobody sees until it fails. Like the foundation under your house, or the engine inside your car, barely anyone remembers it once it's built.",
+    "Socrates feared that writing would give people the appearance of wisdom without the substance.[^phaedrus] He had only seen ink. We have built things that can produce that appearance at scale, and we rarely stop to question them. Athens killed Socrates for asking too many questions.[^apology] I think we are in more danger from asking too few.",
+    "So I build systems people can depend on, I teach people to use their tools instead of being used by them, and I keep asking the uncomfortable questions. Doom will come. But we will be ready for it."
   ]
 }

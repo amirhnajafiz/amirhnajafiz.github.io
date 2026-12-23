@@ -1,11 +1,34 @@
 import { useEffect, useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { AnimatePresence, motion, useScroll, useSpring } from "framer-motion";
 import { cv, site } from "../content";
 import { CloseIcon, DownloadIcon, MenuIcon } from "../lib/icons";
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const [active, setActive] = useState("");
+  const { scrollYProgress } = useScroll();
+  const progress = useSpring(scrollYProgress, { stiffness: 120, damping: 24, mass: 0.3 });
+
+  // Highlight the nav link of the section currently in the middle of the viewport.
+  useEffect(() => {
+    const sections = site.nav
+      .map((n) => document.querySelector<HTMLElement>(n.href))
+      .filter((el): el is HTMLElement => el !== null);
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) if (e.isIntersecting) setActive(`#${e.target.id}`);
+      },
+      { rootMargin: "-45% 0px -50% 0px" }
+    );
+    sections.forEach((el) => observer.observe(el));
+    const onTop = () => window.scrollY < 200 && setActive("");
+    window.addEventListener("scroll", onTop, { passive: true });
+    return () => {
+      observer.disconnect();
+      window.removeEventListener("scroll", onTop);
+    };
+  }, []);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 24);
@@ -25,8 +48,20 @@ export function Navbar() {
         <ul className="nav-links" style={{ display: open ? "flex" : undefined }}>
           {site.nav.map((item) => (
             <li key={item.href}>
-              <a href={item.href} onClick={() => setOpen(false)}>
-                {item.label}
+              <a
+                href={item.href}
+                onClick={() => setOpen(false)}
+                className={active === item.href ? "active" : undefined}
+                aria-current={active === item.href ? "location" : undefined}
+              >
+                {active === item.href && (
+                  <motion.span
+                    className="nav-active-pill"
+                    layoutId="nav-active"
+                    transition={{ type: "spring", stiffness: 380, damping: 32 }}
+                  />
+                )}
+                <span className="nav-label">{item.label}</span>
               </a>
             </li>
           ))}
@@ -77,6 +112,7 @@ export function Navbar() {
           </AnimatePresence>
         </button>
       </div>
+      <motion.div className="scroll-progress" style={{ scaleX: progress }} aria-hidden="true" />
     </nav>
   );
 }

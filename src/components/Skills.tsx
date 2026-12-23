@@ -5,8 +5,8 @@ import { Section, SectionHeading } from "./Section";
 
 export function Skills() {
   return (
-    <Section id="skills" className="section-tinted">
-      <SectionHeading icon={<SparklesIcon />}>Skills</SectionHeading>
+    <Section id="skills">
+      <SectionHeading icon={<SparklesIcon />} path="~/skills">Skills</SectionHeading>
       <div className="skills-grid">
         {skills.map((group, i) => (
           <motion.div

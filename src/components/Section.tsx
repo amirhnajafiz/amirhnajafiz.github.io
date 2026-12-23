@@ -23,18 +23,26 @@ export function Section({ id, className = "", children }: SectionProps) {
   );
 }
 
-/** Gradient-chip heading shared by every section. */
+/** Section heading: a terminal-style path eyebrow above an icon chip + title. */
 export function SectionHeading({
   icon,
+  path,
   children,
 }: {
   icon: ReactNode;
+  /** Shell-style location shown above the title, e.g. "~/papers". */
+  path: string;
   children: ReactNode;
 }) {
   return (
-    <h2 className="section-heading">
-      <span className="heading-icon">{icon}</span>
-      {children}
-    </h2>
+    <div className="section-head">
+      <span className="section-path" aria-hidden="true">
+        <span className="prompt">$</span> cd {path}
+      </span>
+      <h2 className="section-heading">
+        <span className="heading-icon">{icon}</span>
+        {children}
+      </h2>
+    </div>
   );
 }

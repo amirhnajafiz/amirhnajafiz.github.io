@@ -1,0 +1,23 @@
+{
+  "intro": "My research sits where systems meet AI. I study how operating systems and storage stacks should evolve to serve AI workloads, and how to run autonomous agents on any infrastructure without giving up safety and money costs.",
+  "pillars": [
+    {
+      "id": "os",
+      "title": "Operating Systems",
+      "summary": "Understanding and improving how OS kernels, file and storage systems behave under AI workloads, using low-overhead tracing and instrumentation.",
+      "keywords": ["OS Kernel", "File systems", "Monitoring", "Instrumentation"]
+    },
+    {
+      "id": "storage",
+      "title": "Storage for AI",
+      "summary": "Designing distributed, reliable storage for AI clusters, from tiered KV-caches for LLM inference to CephFS, NFS, and GPFS under Kubernetes.",
+      "keywords": ["KV-cache", "LLM inference", "vLLM", "NFS", "GPFS", "LMCache"]
+    },
+    {
+      "id": "security",
+      "title": "Autonomous Agents Security",
+      "summary": "Making AI agents safe to run on any infrastructure: isolating what they can touch, observing what they do, and enforcing least privilege at the OS level.",
+      "keywords": ["Sandboxing", "Least privilege", "Auditing", "DLP"]
+    }
+  ]
+}
