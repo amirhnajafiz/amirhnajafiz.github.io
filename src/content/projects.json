@@ -1,18 +1,22 @@
 [
   {
-    "content": "KV-cache Tier Simulator — Heterogeneous KV-cache tier simulator for LLM inference.",
+    "content": "KV-cache Tier Simulator; Heterogeneous KV-cache tier simulator for LLM inference.",
     "url": "https://github.com/sbu-fsl/KVC-TierSim"
   },
   {
-    "content": "MQTT Blackbox Exporter — Connect, Subscribe and Publish over MQTT broker to check its status.",
+    "content": "vLLM KV-cache Observatory; See what your vLLM KV cache is deciding, and what those decisions cost.",
+    "url": "https://github.com/amirhnajafiz/vllm-kv-observatory"
+  },
+  {
+    "content": "MQTT Blackbox Exporter; Connect, Subscribe and Publish over MQTT broker to check its status.",
     "url": "https://github.com/snapp-incubator/mqtt-blackbox-exporter"
   },
   {
-    "content": "LocalSight — Kubernetes-native observability for pod-local filesystem, log, memory, and ephemeral storage usage.",
+    "content": "LocalSight; Kubernetes-native observability for pod-local filesystem, log, memory, and ephemeral storage usage.",
     "url": "https://github.com/amirhnajafiz/localsight"
   },
   {
-    "content": "MayIGoo — A small service-account authorization service written in Go.",
+    "content": "MayIGoo; A small service-account authorization service written in Go.",
     "url": "https://github.com/amirhnajafiz/mayigoo"
   }
 ]
